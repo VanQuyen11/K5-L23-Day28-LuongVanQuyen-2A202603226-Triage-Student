@@ -1,0 +1,202 @@
+[
+  {
+    "ep": "05-id-P20300-33",
+    "root_cause": "LBL",
+    "evidence": "id 1 frame (f33–f33) trên track dự đoán 20300 dài 6 frame; điểm LiDAR trong hộp trung vị 32, nhỏ nhất 32; cách xe 53.6 m; không sát khoảng đứt; score 0.598; IoU 0.668; ID bên kia 1423/1427; 11 episode khác cùng khoảng frame.\n1 frame lỗi trong f33–f33. Trung vị trong khoảng này là 32 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 0 điểm BEV hiển thị. IoU trung bình 0.668. Dịch tâm lớn nhất so với frame trước trên cùng ID sau bù chuyển động xe, phía nhãn 12.27 m, phía dự đoán 10.86 m. Với cùng ID nhãn, v1 đổi ID dự đoán ở 1/1 cặp frame so sánh được. Tâm nhãn nhảy xa hơn dự đoán, nghi hoán đổi ID nhãn. Tạm chọn LBL. So quỹ đạo hai cụm điểm trước và sau lần đổi để loại trừ ghép nhầm khi hai hộp giao nhau."
+  },
+  {
+    "ep": "02-id-L1177-22",
+    "root_cause": "LBL",
+    "evidence": "id 1 frame (f22–f22) trên track nhãn 1177 dài 20 frame; điểm LiDAR trong hộp trung vị 56, nhỏ nhất 56; cách xe 38.82 m; không sát khoảng đứt; tốc độ 8.245 m/s; score 0.841; IoU 0.736; ID bên kia 20075/20092; nhảy l×w nhãn 1.15 m²; nhảy hướng nhãn 1.6°; 5 episode khác cùng khoảng frame.\n1 frame lỗi trong f22–f22. Trung vị trong khoảng này là 56 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 9 điểm BEV hiển thị. IoU trung bình 0.736. Dịch tâm lớn nhất so với frame trước trên cùng ID sau bù chuyển động xe, phía nhãn 9.63 m, phía dự đoán 4.30 m. Với cùng ID nhãn, v1 đổi ID dự đoán ở 0/1 cặp frame so sánh được. Tâm nhãn nhảy xa hơn dự đoán, nghi hoán đổi ID nhãn. Tạm chọn LBL. So quỹ đạo hai cụm điểm trước và sau lần đổi để loại trừ ghép nhầm khi hai hộp giao nhau."
+  },
+  {
+    "ep": "04-id-P20225-39",
+    "root_cause": "MDL",
+    "evidence": "id 1 frame (f39–f39) trên track dự đoán 20225 dài 8 frame; điểm LiDAR trong hộp trung vị 266, nhỏ nhất 266; cách xe 37.43 m; không sát khoảng đứt; score 0.952; IoU 0.915; ID bên kia 1358/1361; 6 episode khác cùng khoảng frame.\n1 frame lỗi trong f39–f39. Trung vị trong khoảng này là 266 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 20 điểm BEV hiển thị. IoU trung bình 0.915. Dịch tâm lớn nhất so với frame trước trên cùng ID sau bù chuyển động xe, phía nhãn 9.28 m, phía dự đoán 12.16 m. Với cùng ID nhãn, v1 đổi ID dự đoán ở 0/1 cặp frame so sánh được. Tâm dự đoán nhảy xa hơn nhãn, nghi bộ theo dõi đổi vật thể. Tạm chọn MDL. So quỹ đạo hai cụm điểm trước và sau lần đổi để loại trừ ghép nhầm khi hai hộp giao nhau."
+  },
+  {
+    "ep": "05-id-P20309-33",
+    "root_cause": "LBL",
+    "evidence": "id 1 frame (f33–f33) trên track dự đoán 20309 dài 7 frame; điểm LiDAR trong hộp trung vị 12, nhỏ nhất 12; cách xe 52.66 m; không sát khoảng đứt; score 0.586; IoU 0.854; ID bên kia 1423/1427; 11 episode khác cùng khoảng frame.\n1 frame lỗi trong f33–f33. Trung vị trong khoảng này là 12 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 0 điểm BEV hiển thị. IoU trung bình 0.854. Dịch tâm lớn nhất so với frame trước trên cùng ID sau bù chuyển động xe, phía nhãn 12.83 m, phía dự đoán 13.11 m. Với cùng ID nhãn, v1 đổi ID dự đoán ở 1/1 cặp frame so sánh được. Trong 5 frame quanh lần đổi đầu, ID nhãn hiện tại xuất hiện 5 frame và ID dự đoán hiện tại xuất hiện 5 frame. Một ID dự đoán được ghép với 2 ID nhãn qua lần đổi, có thể do track nhãn bị tách. Tạm chọn LBL. Theo dõi hai đầu track nhãn trên BEV. Nếu dự đoán chuyển sang vật khác còn nhãn liên tục thì chuyển sang MDL."
+  },
+  {
+    "ep": "05-yaw-L1227-11",
+    "root_cause": "MDL",
+    "evidence": "yaw 5 frame (f11–f15) trên track nhãn 1227 dài 7 frame; điểm LiDAR trong hộp trung vị 104, nhỏ nhất 98; cách xe 17.17 m; không sát khoảng đứt; tốc độ 4.246 m/s; score 0.961; IoU 0.855; ID bên kia 20122; nhảy l×w nhãn 0.75 m²; nhảy hướng nhãn 173°; lwh nhãn 2.06×0.77×1.28; lwh dự đoán 2.05×0.78×1.3; class nhãn 4 / dự đoán 4; 26 episode khác cùng khoảng frame.\n5 frame lỗi trong f11–f15. Trung vị trong khoảng này là 104 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 8 điểm BEV hiển thị. Sai khác xuất hiện trên 5/7 frame của track nhãn. v1 cũng có loại sai khác này ở 0/5 frame ghép được. Bước nhảy hướng nhãn lớn nhất quanh đoạn lỗi là 173.0°. Sai khác chưa thể hiện đồng thời cả tính kéo dài trên track và tính lặp lại ở hai phiên bản. Tạm chọn MDL. So hướng với quỹ đạo đã bù chuyển động và đầu xe để phân biệt nhãn đảo hướng với dự đoán bị lật."
+  },
+  {
+    "ep": "05-id-P20369-40",
+    "root_cause": "LBL",
+    "evidence": "id 1 frame (f40–f40) trên track dự đoán 20369 dài 2 frame; điểm LiDAR trong hộp trung vị 482, nhỏ nhất 482; cách xe 23.15 m; không sát khoảng đứt; score 0.99; IoU 0.895; ID bên kia 1471/1490; 7 episode khác cùng khoảng frame.\n1 frame lỗi trong f40–f40. Trung vị trong khoảng này là 482 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 47 điểm BEV hiển thị. IoU trung bình 0.895. Dịch tâm lớn nhất so với frame trước trên cùng ID sau bù chuyển động xe, phía nhãn 13.26 m, phía dự đoán 13.21 m. Với cùng ID nhãn, v1 đổi ID dự đoán ở 1/1 cặp frame so sánh được. Trong 5 frame quanh lần đổi đầu, ID nhãn hiện tại xuất hiện 2 frame và ID dự đoán hiện tại xuất hiện 2 frame. Một ID dự đoán được ghép với 2 ID nhãn qua lần đổi, có thể do track nhãn bị tách. Tạm chọn LBL. Theo dõi hai đầu track nhãn trên BEV. Nếu dự đoán chuyển sang vật khác còn nhãn liên tục thì chuyển sang MDL."
+  },
+  {
+    "ep": "05-id-L1490-40",
+    "root_cause": "MDL",
+    "evidence": "id 1 frame (f40–f40) trên track nhãn 1490 dài 2 frame; điểm LiDAR trong hộp trung vị 505, nhỏ nhất 505; cách xe 23.12 m; không sát khoảng đứt; tốc độ 13.274 m/s; score 0.99; IoU 0.895; ID bên kia 20358/20369; nhảy l×w nhãn 0.12 m²; nhảy hướng nhãn 1.4°; 7 episode khác cùng khoảng frame.\n1 frame lỗi trong f40–f40. Trung vị trong khoảng này là 505 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 49 điểm BEV hiển thị. IoU trung bình 0.895. Dịch tâm lớn nhất so với frame trước trên cùng ID sau bù chuyển động xe, phía nhãn 13.26 m, phía dự đoán 13.21 m. Với cùng ID nhãn, v1 đổi ID dự đoán ở 1/1 cặp frame so sánh được. Trong 5 frame quanh lần đổi đầu, ID nhãn hiện tại xuất hiện 2 frame và ID dự đoán hiện tại xuất hiện 2 frame. Cùng ID nhãn được ghép với 2 ID dự đoán, nghi gián đoạn theo dõi. Tạm chọn MDL. Đối chiếu vị trí và kích thước cụm điểm qua lần đổi. Nếu chính nhãn chuyển vật thể thì xét LBL."
+  },
+  {
+    "ep": "05-id-L1142-16",
+    "root_cause": "LBL",
+    "evidence": "id 1 frame (f16–f16) trên track nhãn 1142 dài 17 frame; điểm LiDAR trong hộp trung vị 129, nhỏ nhất 129; cách xe 32.71 m; không sát khoảng đứt; tốc độ 10.605 m/s; score 0.99; IoU 0.788; ID bên kia 20038/20081; nhảy l×w nhãn 0.14 m²; nhảy hướng nhãn 2.9°; 10 episode khác cùng khoảng frame.\n1 frame lỗi trong f16–f16. Trung vị trong khoảng này là 129 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 5 điểm BEV hiển thị. IoU trung bình 0.788. Dịch tâm lớn nhất so với frame trước trên cùng ID sau bù chuyển động xe, phía nhãn 12.75 m, phía dự đoán 11.43 m. Với cùng ID nhãn, v1 đổi ID dự đoán ở 0/1 cặp frame so sánh được. Tâm nhãn nhảy xa hơn dự đoán, nghi hoán đổi ID nhãn. Tạm chọn LBL. So quỹ đạo hai cụm điểm trước và sau lần đổi để loại trừ ghép nhầm khi hai hộp giao nhau."
+  },
+  {
+    "ep": "01-id-P20007-26",
+    "root_cause": "LBL",
+    "evidence": "id 1 frame (f26–f26) trên track dự đoán 20007 dài 29 frame; điểm LiDAR trong hộp trung vị 62, nhỏ nhất 62; cách xe 41.02 m; không sát khoảng đứt; score 0.961; IoU 0.937; ID bên kia 1106/1228; 11 episode khác cùng khoảng frame.\n1 frame lỗi trong f26–f26. Trung vị trong khoảng này là 62 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 8 điểm BEV hiển thị. IoU trung bình 0.937. Dịch tâm lớn nhất so với frame trước trên cùng ID sau bù chuyển động xe, phía nhãn 15.30 m, phía dự đoán 8.57 m. Với cùng ID nhãn, v1 đổi ID dự đoán ở 0/1 cặp frame so sánh được. Tâm nhãn nhảy xa hơn dự đoán, nghi hoán đổi ID nhãn. Tạm chọn LBL. So quỹ đạo hai cụm điểm trước và sau lần đổi để loại trừ ghép nhầm khi hai hộp giao nhau."
+  },
+  {
+    "ep": "05-id-P20280-27",
+    "root_cause": "MDL",
+    "evidence": "id 1 frame (f27–f27) trên track dự đoán 20280 dài 3 frame; điểm LiDAR trong hộp trung vị 260, nhỏ nhất 260; cách xe 29.98 m; sát khoảng đứt dữ liệu; score 0.974; IoU 0.928; ID bên kia 1368/1370; 9 episode khác cùng khoảng frame.\n1 frame lỗi trong f27–f27. Trung vị trong khoảng này là 260 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 24 điểm BEV hiển thị. IoU trung bình 0.928. Dịch tâm lớn nhất so với frame trước trên cùng ID sau bù chuyển động xe, phía nhãn 1.32 m, phía dự đoán 3.31 m. Với cùng ID nhãn, v1 đổi ID dự đoán ở 0/1 cặp frame so sánh được. Tâm dự đoán nhảy xa hơn nhãn, nghi bộ theo dõi đổi vật thể. Tạm chọn MDL. So quỹ đạo hai cụm điểm trước và sau lần đổi để loại trừ ghép nhầm khi hai hộp giao nhau."
+  },
+  {
+    "ep": "02-id-P20092-22",
+    "root_cause": "LBL",
+    "evidence": "id 1 frame (f22–f22) trên track dự đoán 20092 dài 16 frame; điểm LiDAR trong hộp trung vị 52, nhỏ nhất 52; cách xe 38.64 m; không sát khoảng đứt; score 0.841; IoU 0.736; ID bên kia 1177/1212; 5 episode khác cùng khoảng frame.\n1 frame lỗi trong f22–f22. Trung vị trong khoảng này là 52 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 8 điểm BEV hiển thị. IoU trung bình 0.736. Dịch tâm lớn nhất so với frame trước trên cùng ID sau bù chuyển động xe, phía nhãn 9.63 m, phía dự đoán 4.30 m. Với cùng ID nhãn, v1 đổi ID dự đoán ở 0/1 cặp frame so sánh được. Tâm nhãn nhảy xa hơn dự đoán, nghi hoán đổi ID nhãn. Tạm chọn LBL. So quỹ đạo hai cụm điểm trước và sau lần đổi để loại trừ ghép nhầm khi hai hộp giao nhau."
+  },
+  {
+    "ep": "03-id-P20028-8",
+    "root_cause": "MDL",
+    "evidence": "id 1 frame (f8–f8) trên track dự đoán 20028 dài 14 frame; điểm LiDAR trong hộp trung vị 1821, nhỏ nhất 1821; cách xe 6.37 m; không sát khoảng đứt; score 0.836; IoU 0.932; ID bên kia 1131/1136; 8 episode khác cùng khoảng frame.\n1 frame lỗi trong f8–f8. Trung vị trong khoảng này là 1821 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 95 điểm BEV hiển thị. IoU trung bình 0.932. Dịch tâm lớn nhất so với frame trước trên cùng ID sau bù chuyển động xe, phía nhãn 0.08 m, phía dự đoán 3.33 m. Với cùng ID nhãn, v1 đổi ID dự đoán ở 0/1 cặp frame so sánh được. Tâm dự đoán nhảy xa hơn nhãn, nghi bộ theo dõi đổi vật thể. Tạm chọn MDL. So quỹ đạo hai cụm điểm trước và sau lần đổi để loại trừ ghép nhầm khi hai hộp giao nhau."
+  },
+  {
+    "ep": "05-size-L1480-37",
+    "root_cause": "MDL",
+    "evidence": "size 2 frame (f37–f38) trên track nhãn 1480 dài 2 frame; điểm LiDAR trong hộp trung vị 191, nhỏ nhất 114; cách xe 51.45 m; sát khoảng đứt dữ liệu; tốc độ 0.798 m/s; score 0.929; IoU 0.571; ID bên kia 20361; nhảy l×w nhãn 4.58 m²; nhảy hướng nhãn 3.8°; lwh nhãn 10.8×2.93×3.22; lwh dự đoán 6.72×2.97×3.27; class nhãn 3 / dự đoán 3; 4 episode khác cùng khoảng frame.\n2 frame lỗi trong f37–f38. Trung vị trong khoảng này là 191 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 13.5 điểm BEV hiển thị. Sai khác xuất hiện trên 2/2 frame của track nhãn. v1 cũng có loại sai khác này ở 0/2 frame ghép được. Kích thước trung bình nhãn [10.8, 2.93, 3.22] m, dự đoán [6.72, 2.97, 3.27] m. Sai khác chưa thể hiện đồng thời cả tính kéo dài trên track và tính lặp lại ở hai phiên bản. Tạm chọn MDL. So biên hộp với cụm điểm ở các frame ít che khuất để xác định phía sai kích thước."
+  },
+  {
+    "ep": "03-id-L1377-57",
+    "root_cause": "MDL",
+    "evidence": "id 1 frame (f57–f57) trên track nhãn 1377 dài 8 frame; điểm LiDAR trong hộp trung vị 45, nhỏ nhất 45; cách xe 36.76 m; không sát khoảng đứt; tốc độ 0.105 m/s; score 0.856; IoU 0.758; ID bên kia 20252/20262; nhảy l×w nhãn 0.44 m²; nhảy hướng nhãn 177°; 5 episode khác cùng khoảng frame.\n1 frame lỗi trong f57–f57. Trung vị trong khoảng này là 45 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 2 điểm BEV hiển thị. IoU trung bình 0.758. Dịch tâm lớn nhất so với frame trước trên cùng ID sau bù chuyển động xe, phía nhãn 0.13 m, phía dự đoán thiếu cặp liên tiếp có bù chuyển động. Trong 5 frame quanh lần đổi đầu, ID nhãn hiện tại xuất hiện 5 frame và ID dự đoán hiện tại xuất hiện 3 frame. ID dự đoán xuất hiện ngắn hơn, nghi mất liên kết theo dõi. Tạm chọn MDL. Kiểm tra hai đầu đoạn ngắn có nối về cùng vật thể hay là vật khác đi qua."
+  },
+  {
+    "ep": "01-id-L1379-50",
+    "root_cause": "MDL",
+    "evidence": "id 1 frame (f50–f50) trên track nhãn 1379 dài 9 frame; điểm LiDAR trong hộp trung vị 6, nhỏ nhất 6; cách xe 37.49 m; không sát khoảng đứt; tốc độ 0.066 m/s; score 0.567; IoU 0.899; ID bên kia 20252/20288; nhảy l×w nhãn 0.05 m²; nhảy hướng nhãn 1.5°; 16 episode khác cùng khoảng frame.\n1 frame lỗi trong f50–f50. Trung vị trong khoảng này là 6 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 1 điểm BEV hiển thị. IoU trung bình 0.899. Dịch tâm lớn nhất so với frame trước trên cùng ID sau bù chuyển động xe, phía nhãn 0.06 m, phía dự đoán thiếu cặp liên tiếp có bù chuyển động. Trong 5 frame quanh lần đổi đầu, ID nhãn hiện tại xuất hiện 4 frame và ID dự đoán hiện tại xuất hiện 1 frame. ID dự đoán xuất hiện ngắn hơn, nghi mất liên kết theo dõi. Tạm chọn MDL. Kiểm tra hai đầu đoạn ngắn có nối về cùng vật thể hay là vật khác đi qua.o"
+  },
+  {
+    "ep": "05-id-L1206-21",
+    "root_cause": "MDL",
+    "evidence": "id 1 frame (f21–f21) trên track nhãn 1206 dài 13 frame; điểm LiDAR trong hộp trung vị 9, nhỏ nhất 9; cách xe 27.36 m; sát khoảng đứt dữ liệu; tốc độ 10.622 m/s; score 0.505; IoU 0.726; ID bên kia 20118/20194; nhảy l×w nhãn 0.14 m²; nhảy hướng nhãn 4.5°; 4 episode khác cùng khoảng frame.\n1 frame lỗi trong f21–f21. Trung vị trong khoảng này là 9 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 0 điểm BEV hiển thị. IoU trung bình 0.726. Dịch tâm lớn nhất so với frame trước trên cùng ID sau bù chuyển động xe, phía nhãn 3.02 m, phía dự đoán 3.61 m. Trong 5 frame quanh lần đổi đầu, ID nhãn hiện tại xuất hiện 3 frame và ID dự đoán hiện tại xuất hiện 2 frame. Cùng ID nhãn được ghép với 2 ID dự đoán, nghi gián đoạn theo dõi. Tạm chọn MDL. Đối chiếu vị trí và kích thước cụm điểm qua lần đổi. Nếu chính nhãn chuyển vật thể thì xét LBL."
+  },
+  {
+    "ep": "01-id-L1339-43",
+    "root_cause": "MDL",
+    "evidence": "id 2 frame (f43–f44) trên track nhãn 1339 dài 10 frame; điểm LiDAR trong hộp trung vị 139, nhỏ nhất 125; cách xe 35.93 m; không sát khoảng đứt; tốc độ 0.232 m/s; score 0.961; IoU 0.652; ID bên kia 20223/20231; nhảy l×w nhãn 1.75 m²; nhảy hướng nhãn 1°; 19 episode khác cùng khoảng frame.\n2 frame lỗi trong f43–f44. Trung vị trong khoảng này là 139 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 15 điểm BEV hiển thị. IoU trung bình 0.652. Dịch tâm lớn nhất so với frame trước trên cùng ID sau bù chuyển động xe, phía nhãn 0.28 m, phía dự đoán 0.81 m. Với cùng ID nhãn, v1 đổi ID dự đoán ở 2/2 cặp frame so sánh được. Trong 5 frame quanh lần đổi đầu, ID nhãn hiện tại xuất hiện 5 frame và ID dự đoán hiện tại xuất hiện 3 frame. ID dự đoán xuất hiện ngắn hơn, nghi mất liên kết theo dõi. Tạm chọn MDL. Kiểm tra hai đầu đoạn ngắn có nối về cùng vật thể hay là vật khác đi qua."
+  },
+  {
+    "ep": "03-id-L1112-5",
+    "root_cause": "MDL",
+    "evidence": "id 3 frame (f5–f8) trên track nhãn 1112 dài 19 frame; điểm LiDAR trong hộp trung vị 876, nhỏ nhất 139; cách xe 13.75 m; sát khoảng đứt dữ liệu; tốc độ 0.057 m/s; score 0.91; IoU 0.878; ID bên kia 20011/20032/20045; nhảy l×w nhãn 1.08 m²; nhảy hướng nhãn 3.8°; 15 episode khác cùng khoảng frame.\n3 frame lỗi trong f5–f8. Trung vị trong khoảng này là 876 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 61 điểm BEV hiển thị. IoU trung bình 0.878. Dịch tâm lớn nhất so với frame trước trên cùng ID sau bù chuyển động xe, phía nhãn 0.18 m, phía dự đoán 0.14 m. Với cùng ID nhãn, v1 đổi ID dự đoán ở 3/3 cặp frame so sánh được. Trong 5 frame quanh lần đổi đầu, ID nhãn hiện tại xuất hiện 5 frame và ID dự đoán hiện tại xuất hiện 3 frame. ID dự đoán xuất hiện ngắn hơn, nghi mất liên kết theo dõi. Tạm chọn MDL. Kiểm tra hai đầu đoạn ngắn có nối về cùng vật thể hay là vật khác đi qua."
+  },
+  {
+    "ep": "01-cls-L1116-0",
+    "root_cause": "LBL",
+    "evidence": "cls 9 frame (f0–f8) trên track nhãn 1116 dài 10 frame; điểm LiDAR trong hộp trung vị 157, nhỏ nhất 44; cách xe 25.2 m; không sát khoảng đứt; tốc độ 0.213 m/s; score 0.917; IoU 0.863; ID bên kia 20004; nhảy l×w nhãn 2.38 m²; nhảy hướng nhãn 4°; lwh nhãn 4.2×1.82×1.53; lwh dự đoán 4.17×1.83×1.53; class nhãn 2 / dự đoán 1; 30 episode khác cùng khoảng frame.\n9 frame lỗi trong f0–f8. Trung vị trong khoảng này là 157 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 15 điểm BEV hiển thị. Sai khác xuất hiện trên 9/10 frame của track nhãn. v1 cũng có loại sai khác này ở 9/9 frame ghép được. Class nhãn phổ biến là 2, dự đoán là 1. Sai khác kéo dài và lặp lại ở hai phiên bản, nghi thuộc tính nhãn sai. Hai mô hình vẫn có thể cùng sai. Tạm chọn LBL. Đối chiếu kích thước và hình dạng cụm điểm dọc track để xác định phía gán sai class."
+  },
+  {
+    "ep": "01-id-L1371-49",
+    "root_cause": "MDL",
+    "evidence": "id 1 frame (f49–f49) trên track nhãn 1371 dài 9 frame; điểm LiDAR trong hộp trung vị 16, nhỏ nhất 16; cách xe 29.81 m; không sát khoảng đứt; tốc độ 5.575 m/s; score 0.586; IoU 0.831; ID bên kia 20249/20283; nhảy l×w nhãn 0.71 m²; nhảy hướng nhãn 178.8°; 12 episode khác cùng khoảng frame.\n1 frame lỗi trong f49–f49. Trung vị trong khoảng này là 16 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 1 điểm BEV hiển thị. IoU trung bình 0.831. Dịch tâm lớn nhất so với frame trước trên cùng ID sau bù chuyển động xe, phía nhãn 6.17 m, phía dự đoán thiếu cặp liên tiếp có bù chuyển động. Với cùng ID nhãn, v1 đổi ID dự đoán ở 0/1 cặp frame so sánh được. Trong 5 frame quanh lần đổi đầu, ID nhãn hiện tại xuất hiện 4 frame và ID dự đoán hiện tại xuất hiện 2 frame. ID dự đoán xuất hiện ngắn hơn, nghi mất liên kết theo dõi. Tạm chọn MDL. Kiểm tra hai đầu đoạn ngắn có nối về cùng vật thể hay là vật khác đi qua."
+  },
+  {
+    "ep": "02-id-L1319-46",
+    "root_cause": "MDL",
+    "evidence": "id 1 frame (f46–f46) trên track nhãn 1319 dài 8 frame; điểm LiDAR trong hộp trung vị 13, nhỏ nhất 13; cách xe 44.36 m; không sát khoảng đứt; tốc độ 0.908 m/s; score 0.629; IoU 0.431; ID bên kia 20203/20221; nhảy l×w nhãn 0.11 m²; nhảy hướng nhãn 6°; 2 episode khác cùng khoảng frame.\n1 frame lỗi trong f46–f46. Trung vị trong khoảng này là 13 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 2 điểm BEV hiển thị. IoU trung bình 0.431. Dịch tâm lớn nhất so với frame trước trên cùng ID sau bù chuyển động xe, phía nhãn 0.91 m, phía dự đoán thiếu cặp liên tiếp có bù chuyển động. Với cùng ID nhãn, v1 đổi ID dự đoán ở 0/1 cặp frame so sánh được. Trong 5 frame quanh lần đổi đầu, ID nhãn hiện tại xuất hiện 3 frame và ID dự đoán hiện tại xuất hiện 1 frame. ID dự đoán xuất hiện ngắn hơn, nghi mất liên kết theo dõi. Tạm chọn MDL. Kiểm tra hai đầu đoạn ngắn có nối về cùng vật thể hay là vật khác đi qua."
+  },
+  {
+    "ep": "01-id-L1324-38",
+    "root_cause": "LBL",
+    "evidence": "id 1 frame (f38–f38) trên track nhãn 1324 dài 13 frame; điểm LiDAR trong hộp trung vị 21, nhỏ nhất 21; cách xe 33.21 m; không sát khoảng đứt; tốc độ 3.354 m/s; score 0.616; IoU 0.888; ID bên kia 20210/20221; nhảy l×w nhãn 1.47 m²; nhảy hướng nhãn 7.5°; 8 episode khác cùng khoảng frame.\n1 frame lỗi trong f38–f38. Trung vị trong khoảng này là 21 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 0 điểm BEV hiển thị. IoU trung bình 0.888. Dịch tâm lớn nhất so với frame trước trên cùng ID sau bù chuyển động xe, phía nhãn 7.57 m, phía dự đoán 3.08 m. Với cùng ID nhãn, v1 đổi ID dự đoán ở 1/1 cặp frame so sánh được. Tâm nhãn nhảy xa hơn dự đoán, nghi hoán đổi ID nhãn. Tạm chọn LBL. So quỹ đạo hai cụm điểm trước và sau lần đổi để loại trừ ghép nhầm khi hai hộp giao nhau."
+  },
+  {
+    "ep": "03-id-L1170-18",
+    "root_cause": "LBL",
+    "evidence": "id 1 frame (f18–f18) trên track nhãn 1170 dài 6 frame; điểm LiDAR trong hộp trung vị 599, nhỏ nhất 599; cách xe 11.13 m; không sát khoảng đứt; tốc độ 4.913 m/s; score 0.93; IoU 0.833; ID bên kia 20038/20066; nhảy l×w nhãn 0.2 m²; nhảy hướng nhãn 177.2°; 11 episode khác cùng khoảng frame.\n1 frame lỗi trong f18–f18. Trung vị trong khoảng này là 599 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 47 điểm BEV hiển thị. IoU trung bình 0.833. Dịch tâm lớn nhất so với frame trước trên cùng ID sau bù chuyển động xe, phía nhãn 4.91 m, phía dự đoán 1.12 m. Với cùng ID nhãn, v1 đổi ID dự đoán ở 0/1 cặp frame so sánh được. Tâm nhãn nhảy xa hơn dự đoán, nghi hoán đổi ID nhãn. Tạm chọn LBL. So quỹ đạo hai cụm điểm trước và sau lần đổi để loại trừ ghép nhầm khi hai hộp giao nhau."
+  },
+  {
+    "ep": "04-id-L1361-39",
+    "root_cause": "MDL",
+    "evidence": "id 1 frame (f39–f39) trên track nhãn 1361 dài 7 frame; điểm LiDAR trong hộp trung vị 270, nhỏ nhất 270; cách xe 37.63 m; không sát khoảng đứt; tốc độ 9.118 m/s; score 0.952; IoU 0.915; ID bên kia 20225/20227; nhảy l×w nhãn 1.96 m²; nhảy hướng nhãn 1.9°; 6 episode khác cùng khoảng frame.\n1 frame lỗi trong f39–f39. Trung vị trong khoảng này là 270 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 20 điểm BEV hiển thị. IoU trung bình 0.915. Dịch tâm lớn nhất so với frame trước trên cùng ID sau bù chuyển động xe, phía nhãn 9.28 m, phía dự đoán 12.16 m. Với cùng ID nhãn, v1 đổi ID dự đoán ở 0/1 cặp frame so sánh được. Tâm dự đoán nhảy xa hơn nhãn, nghi bộ theo dõi đổi vật thể. Tạm chọn MDL. So quỹ đạo hai cụm điểm trước và sau lần đổi để loại trừ ghép nhầm khi hai hộp giao nhau."
+  },
+  {
+    "ep": "03-miss-L1194-18",
+    "root_cause": "MDL",
+    "evidence": "miss 3 frame (f18–f20) trên track nhãn 1194 dài 3 frame; điểm LiDAR trong hộp trung vị 59, nhỏ nhất 17; cách xe 17.33 m; sát khoảng đứt dữ liệu; tốc độ 0.921 m/s; nhảy l×w nhãn 0 m²; nhảy hướng nhãn 64°; 23 episode khác cùng khoảng frame.\n3 frame lỗi trong f18–f20. Trung vị trong khoảng này là 59 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 2 điểm BEV hiển thị. v1 khớp 3/3 hộp này. Có 3/3 hộp đạt ít nhất 8 điểm, 2/3 frame sát gap, tối đa 12 nhãn cùng bị bỏ sót trong một frame. v2 mất các khớp mà v1 tìm được trên cùng nhãn class 5, dù có tín hiệu LiDAR. Tạm chọn MDL. Đo độ lệch tâm của dự đoán gần nhất để phân biệt lỗi định vị với bỏ sót hoàn toàn."
+  },
+  {
+    "ep": "05-miss-L1499-43",
+    "root_cause": "SNS",
+    "evidence": "miss 4 frame (f43–f46) trên track nhãn 1499 dài 7 frame; điểm LiDAR trong hộp trung vị 0, nhỏ nhất 0; cách xe 46.97 m; không sát khoảng đứt; tốc độ 2.77 m/s; nhảy l×w nhãn 0.79 m²; nhảy hướng nhãn 27.7°; 33 episode khác cùng khoảng frame.\n4 frame lỗi trong f43–f46. Trung vị trong khoảng này là 0 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 0 điểm BEV hiển thị. v1 khớp 0/4 hộp này. Có 0/4 hộp đạt ít nhất 8 điểm, 0/4 frame sát gap, tối đa 22 nhãn cùng bị bỏ sót trong một frame. Đa số hộp có tín hiệu thưa, có thể vật bị che hoặc nằm ngoài vùng đo tốt. Tạm chọn SNS. So số điểm trong hộp và vùng kế bên. Nếu cụm điểm lệch ổn định khỏi tâm nhãn thì kiểm tra LBL."
+  },
+  {
+    "ep": "04-miss-L1252-18",
+    "root_cause": "SNS",
+    "evidence": "miss 5 frame (f18–f22) trên track nhãn 1252 dài 5 frame; điểm LiDAR trong hộp trung vị 0, nhỏ nhất 0; cách xe 40.25 m; không sát khoảng đứt; tốc độ 9.644 m/s; nhảy l×w nhãn 1.02 m²; nhảy hướng nhãn 4.5°; 51 episode khác cùng khoảng frame.\n5 frame lỗi trong f18–f22. Trung vị trong khoảng này là 0 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 0 điểm BEV hiển thị. v1 khớp 0/5 hộp này. Có 0/5 hộp đạt ít nhất 8 điểm, 0/5 frame sát gap, tối đa 24 nhãn cùng bị bỏ sót trong một frame. Đa số hộp có tín hiệu thưa, có thể vật bị che hoặc nằm ngoài vùng đo tốt. Tạm chọn SNS. So số điểm trong hộp và vùng kế bên. Nếu cụm điểm lệch ổn định khỏi tâm nhãn thì kiểm tra LBL."
+  },
+  {
+    "ep": "03-miss-L1140-12",
+    "root_cause": "MDL",
+    "evidence": "miss 4 frame (f12–f16) trên track nhãn 1140 dài 12 frame; điểm LiDAR trong hộp trung vị 76, nhỏ nhất 7; cách xe 23.69 m; không sát khoảng đứt; tốc độ 0.079 m/s; nhảy l×w nhãn 0.89 m²; nhảy hướng nhãn 2.1°; 12 episode khác cùng khoảng frame.\n4 frame lỗi trong f12–f16. Trung vị trong khoảng này là 76 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 7 điểm BEV hiển thị. v1 khớp 3/4 hộp này. Có 3/4 hộp đạt ít nhất 8 điểm, 0/4 frame sát gap, tối đa 4 nhãn cùng bị bỏ sót trong một frame. v2 mất các khớp mà v1 tìm được trên cùng nhãn class 1, dù có tín hiệu LiDAR. Tạm chọn MDL. Đo độ lệch tâm của dự đoán gần nhất để phân biệt lỗi định vị với bỏ sót hoàn toàn."
+  },
+  {
+    "ep": "01-miss-L1104-0",
+    "root_cause": "MDL",
+    "evidence": "miss 6 frame (f0–f7) trên track nhãn 1104 dài 8 frame; điểm LiDAR trong hộp trung vị 46, nhỏ nhất 6; cách xe 25.53 m; không sát khoảng đứt; tốc độ 1.207 m/s; nhảy l×w nhãn 0.22 m²; nhảy hướng nhãn 22°; 28 episode khác cùng khoảng frame.\n6 frame lỗi trong f0–f7. Trung vị trong khoảng này là 46 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 7.5 điểm BEV hiển thị. v1 khớp 5/6 hộp này. Có 5/6 hộp đạt ít nhất 8 điểm, 0/6 frame sát gap, tối đa 10 nhãn cùng bị bỏ sót trong một frame. v2 mất các khớp mà v1 tìm được trên cùng nhãn class 5, dù có tín hiệu LiDAR. Tạm chọn MDL. Đo độ lệch tâm của dự đoán gần nhất để phân biệt lỗi định vị với bỏ sót hoàn toàn."
+  },
+  {
+    "ep": "03-fp-P20124-22",
+    "root_cause": "LBL",
+    "evidence": "fp 4 frame (f22–f25) trên track dự đoán 20124 dài 5 frame; điểm LiDAR trong hộp trung vị 110.5, nhỏ nhất 7; cách xe 39.83 m; sát khoảng đứt dữ liệu; score 0.866; 93 episode khác cùng khoảng frame.\n4 frame lỗi trong f22–f25. Trung vị trong khoảng này là 110.5 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 6 điểm BEV hiển thị. Có 4/4 frame mà v1 cũng có hộp chồng lên dự đoán v2 với IoU ≥ 0,3. Score trung bình v2 là 0.866. Hai phiên bản cùng phát hiện vùng có điểm nhưng v2 không ghép được nhãn, nghi thiếu hoặc lệch nhãn. Tạm chọn LBL. Kiểm tra chuyển động của cụm điểm và hộp nhãn gần nhất để loại trừ dự đoán trùng của mô hình."
+  },
+  {
+    "ep": "04-miss-L1337-29",
+    "root_cause": "MDL",
+    "evidence": "miss 3 frame (f29–f31) trên track nhãn 1337 dài 10 frame; điểm LiDAR trong hộp trung vị 15, nhỏ nhất 14; cách xe 43.05 m; không sát khoảng đứt; tốc độ 12.716 m/s; nhảy l×w nhãn 0.65 m²; nhảy hướng nhãn 5.5°; 4 episode khác cùng khoảng frame.\n3 frame lỗi trong f29–f31. Trung vị trong khoảng này là 15 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 2 điểm BEV hiển thị. v1 khớp 3/3 hộp này. Có 3/3 hộp đạt ít nhất 8 điểm, 0/3 frame sát gap, tối đa 2 nhãn cùng bị bỏ sót trong một frame. v2 mất các khớp mà v1 tìm được trên cùng nhãn class 1, dù có tín hiệu LiDAR. Tạm chọn MDL. Đo độ lệch tâm của dự đoán gần nhất để phân biệt lỗi định vị với bỏ sót hoàn toàn."
+  },
+  {
+    "ep": "04-miss-L1201-8",
+    "root_cause": "LBL",
+    "evidence": "miss 5 frame (f8–f12) trên track nhãn 1201 dài 5 frame; điểm LiDAR trong hộp trung vị 0, nhỏ nhất 0; cách xe 20.08 m; sát khoảng đứt dữ liệu; tốc độ 0.001 m/s; nhảy l×w nhãn 0 m²; nhảy hướng nhãn 2.4°; 26 episode khác cùng khoảng frame.\n5 frame lỗi trong f8–f12. Trung vị trong khoảng này là 0 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 0 điểm BEV hiển thị. v1 khớp 0/5 hộp này. Có 0/5 hộp đạt ít nhất 8 điểm, 1/5 frame sát gap, tối đa 15 nhãn cùng bị bỏ sót trong một frame. Cả vùng chiếu và hộp đều rất ít tín hiệu, nghi nhãn không còn bám vật. Tạm chọn LBL. Kiểm tra vùng lân cận và các frame hai đầu. Nếu cả cung góc mất điểm thì xét SNS, chưa đủ căn cứ xóa nhãn."
+  },
+  {
+    "ep": "03-miss-L1243-22",
+    "root_cause": "SNS",
+    "evidence": "miss 3 frame (f22–f24) trên track nhãn 1243 dài 4 frame; điểm LiDAR trong hộp trung vị 0, nhỏ nhất 0; cách xe 43.23 m; sát khoảng đứt dữ liệu; tốc độ 0.453 m/s; nhảy l×w nhãn 1.06 m²; nhảy hướng nhãn 2.4°; 87 episode khác cùng khoảng frame.\n3 frame lỗi trong f22–f24. Trung vị trong khoảng này là 0 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 0 điểm BEV hiển thị. v1 khớp 0/3 hộp này. Có 0/3 hộp đạt ít nhất 8 điểm, 1/3 frame sát gap, tối đa 33 nhãn cùng bị bỏ sót trong một frame. Đa số hộp có tín hiệu thưa, có thể vật bị che hoặc nằm ngoài vùng đo tốt. Tạm chọn SNS. So số điểm trong hộp và vùng kế bên. Nếu cụm điểm lệch ổn định khỏi tâm nhãn thì kiểm tra LBL."
+  },
+  {
+    "ep": "01-miss-L1432-53",
+    "root_cause": "SNS",
+    "evidence": "miss 3 frame (f53–f55) trên track nhãn 1432 dài 3 frame; điểm LiDAR trong hộp trung vị 6, nhỏ nhất 6; cách xe 27.43 m; không sát khoảng đứt; tốc độ 0.063 m/s; nhảy l×w nhãn 0.41 m²; nhảy hướng nhãn 1.4°; 24 episode khác cùng khoảng frame.\n3 frame lỗi trong f53–f55. Trung vị trong khoảng này là 6 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 1 điểm BEV hiển thị. v1 khớp 0/3 hộp này. Có 0/3 hộp đạt ít nhất 8 điểm, 0/3 frame sát gap, tối đa 12 nhãn cùng bị bỏ sót trong một frame. Đa số hộp có tín hiệu thưa, có thể vật bị che hoặc nằm ngoài vùng đo tốt. Tạm chọn SNS. So số điểm trong hộp và vùng kế bên. Nếu cụm điểm lệch ổn định khỏi tâm nhãn thì kiểm tra LBL."
+  },
+  {
+    "ep": "05-miss-L1545-45",
+    "root_cause": "SNS",
+    "evidence": "miss 4 frame (f45–f48) trên track nhãn 1545 dài 5 frame; điểm LiDAR trong hộp trung vị 0, nhỏ nhất 0; cách xe 53.22 m; không sát khoảng đứt; tốc độ 0.438 m/s; nhảy l×w nhãn 1.06 m²; nhảy hướng nhãn 2.5°; 31 episode khác cùng khoảng frame.\n4 frame lỗi trong f45–f48. Trung vị trong khoảng này là 0 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 0 điểm BEV hiển thị. v1 khớp 0/4 hộp này. Có 0/4 hộp đạt ít nhất 8 điểm, 0/4 frame sát gap, tối đa 22 nhãn cùng bị bỏ sót trong một frame. Đa số hộp có tín hiệu thưa, có thể vật bị che hoặc nằm ngoài vùng đo tốt. Tạm chọn SNS. So số điểm trong hộp và vùng kế bên. Nếu cụm điểm lệch ổn định khỏi tâm nhãn thì kiểm tra LBL."
+  },
+  {
+    "ep": "03-miss-L1377-54",
+    "root_cause": "MDL",
+    "evidence": "miss 3 frame (f54–f56) trên track nhãn 1377 dài 8 frame; điểm LiDAR trong hộp trung vị 46, nhỏ nhất 45; cách xe 36.77 m; không sát khoảng đứt; tốc độ 0.105 m/s; nhảy l×w nhãn 0.44 m²; nhảy hướng nhãn 177°; 7 episode khác cùng khoảng frame.\n3 frame lỗi trong f54–f56. Trung vị trong khoảng này là 46 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 2 điểm BEV hiển thị. v1 khớp 2/3 hộp này. Có 3/3 hộp đạt ít nhất 8 điểm, 0/3 frame sát gap, tối đa 4 nhãn cùng bị bỏ sót trong một frame. v2 mất các khớp mà v1 tìm được trên cùng nhãn class 1, dù có tín hiệu LiDAR. Tạm chọn MDL. Đo độ lệch tâm của dự đoán gần nhất để phân biệt lỗi định vị với bỏ sót hoàn toàn."
+  },
+  {
+    "ep": "04-miss-L1130-1",
+    "root_cause": "MDL",
+    "evidence": "miss 3 frame (f1–f3) trên track nhãn 1130 dài 3 frame; điểm LiDAR trong hộp trung vị 83, nhỏ nhất 19; cách xe 18.58 m; sát khoảng đứt dữ liệu; tốc độ 1.135 m/s; nhảy l×w nhãn 0.24 m²; nhảy hướng nhãn 7°; 13 episode khác cùng khoảng frame.\n3 frame lỗi trong f1–f3. Trung vị trong khoảng này là 83 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 9 điểm BEV hiển thị. v1 khớp 2/3 hộp này. Có 3/3 hộp đạt ít nhất 8 điểm, 2/3 frame sát gap, tối đa 11 nhãn cùng bị bỏ sót trong một frame. v2 mất các khớp mà v1 tìm được trên cùng nhãn class 5, dù có tín hiệu LiDAR. Tạm chọn MDL. Đo độ lệch tâm của dự đoán gần nhất để phân biệt lỗi định vị với bỏ sót hoàn toàn."
+  },
+  {
+    "ep": "02-fp-P20261-1",
+    "root_cause": "MDL",
+    "evidence": "fp 3 frame (f1–f3) trên track dự đoán 20261 dài 3 frame; điểm LiDAR trong hộp trung vị 0, nhỏ nhất 0; cách xe 30.94 m; không sát khoảng đứt; score 0.428; 12 episode khác cùng khoảng frame.\n3 frame lỗi trong f1–f3. Trung vị trong khoảng này là 0 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 0 điểm BEV hiển thị. Có 0/3 frame mà v1 cũng có hộp chồng lên dự đoán v2 với IoU ≥ 0,3. Score trung bình v2 là 0.428. Bằng chứng về một vật thể độc lập chưa đủ mạnh, nghi dự đoán thừa. Tạm chọn MDL. Nếu cụm điểm bám theo hộp qua nhiều frame và không có nhãn tương ứng, xét LBL."
+  },
+  {
+    "ep": "05-fp-P20128-12",
+    "root_cause": "LBL",
+    "evidence": "fp 3 frame (f12–f15) trên track dự đoán 20128 dài 3 frame; điểm LiDAR trong hộp trung vị 69, nhỏ nhất 31; cách xe 37.03 m; không sát khoảng đứt; score 0.927; 22 episode khác cùng khoảng frame.\n3 frame lỗi trong f12–f15. Trung vị trong khoảng này là 69 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 0 điểm BEV hiển thị. Có 3/3 frame mà v1 cũng có hộp chồng lên dự đoán v2 với IoU ≥ 0,3. Score trung bình v2 là 0.927. Hai phiên bản cùng phát hiện vùng có điểm nhưng v2 không ghép được nhãn, nghi thiếu hoặc lệch nhãn. Tạm chọn LBL. Kiểm tra chuyển động của cụm điểm và hộp nhãn gần nhất để loại trừ dự đoán trùng của mô hình."
+  },
+  {
+    "ep": "05-miss-L1582-52",
+    "root_cause": "LBL",
+    "evidence": "miss 5 frame (f52–f56) trên track nhãn 1582 dài 5 frame; điểm LiDAR trong hộp trung vị 0, nhỏ nhất 0; cách xe 25.97 m; không sát khoảng đứt; tốc độ 0.001 m/s; nhảy l×w nhãn 0 m²; nhảy hướng nhãn 0.5°; 5 episode khác cùng khoảng frame.\n5 frame lỗi trong f52–f56. Trung vị trong khoảng này là 0 điểm LiDAR/hộp theo support. Hình chiếu hộp ở các frame lỗi chứa trung vị 0 điểm BEV hiển thị. v1 khớp 0/5 hộp này. Có 0/5 hộp đạt ít nhất 8 điểm, 0/5 frame sát gap, tối đa 3 nhãn cùng bị bỏ sót trong một frame. Cả vùng chiếu và hộp đều rất ít tín hiệu, nghi nhãn không còn bám vật. Tạm chọn LBL. Kiểm tra vùng lân cận và các frame hai đầu. Nếu cả cung góc mất điểm thì xét SNS, chưa đủ căn cứ xóa nhãn."
+  }
+]

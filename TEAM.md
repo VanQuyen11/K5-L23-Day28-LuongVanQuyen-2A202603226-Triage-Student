@@ -1,11 +1,14 @@
 # Thành viên và phân công · Day 28
 
-- Tên nhóm
-- Mã nhóm dùng cho evalkit và giao diện
+- Tên nhóm: Lương Văn Quyến
+- Mã nhóm dùng cho evalkit và giao diện: LVQ-2A202603226
 
 | Họ và tên | MSSV | Vai trò | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Lương Văn Quyến | 2A202603226 | P1, P3, P5 | Điều phối nhóm, đánh giá mô hình và phân tích lát dữ liệu (T1–T3), phụ trách sửa nhãn (T5) |
+| Phạm Anh Tuấn | 2A202603232 | P2, P4 | Phụ trách phân loại và tổng hợp 40 episode (T4), viết báo cáo nhóm, đề xuất quyết định và chuẩn bị slide (T6) |
+
+Ở T4, Quyến phân loại 20 episode đầu và Tuấn phân loại 20 episode cuối theo thứ tự trong `sample40.json`. Mỗi người phản biện ít nhất 5 episode của người kia và tự viết báo cáo cá nhân ở T6.
 
 | Mã | Vai trò | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
